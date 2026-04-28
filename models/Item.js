@@ -17,6 +17,11 @@ const itemSchema = new mongoose.Schema(
       required: [true, "Price is required"],
       min: [0, "Price cannot be negative"],
     },
+    modelnumber: {
+      type: String,
+      required: [true, "Model number is required"],
+      trim: true,
+    },
     description: {
       type: String,
       required: [true, "Description is required"],
@@ -27,11 +32,7 @@ const itemSchema = new mongoose.Schema(
       default: "",
       trim: true,
     },
-    modelnumber: {
-      type: String,
-      required: [true, "Model number is required"],
-      trim: true,
-    },
+
   },
   { timestamps: true }
 );
